@@ -19,15 +19,20 @@ public class EjercicioEnClaseJuego {
 
     public static void jugarTresEnRaya(Scanner sc) {
         char[][] tablero = new char[3][3];
-        int[] coordenadas;
-
+        
+        boolean turnoX = true;
+        while(true){
+            if (turnoX) {
+                jugarTurno('X', tablero, sc);
+            } else{
+                jugarTurno('O', tablero, sc);   
+            }
+            turnoX = !turnoX;
+            
+            
+        }
         
 
-        //Mostrar el tablero
-        mostrarTablero(tablero);
-
-        //Pedir coordenadas
-        coordenadas = pedirCoordenadas(sc);
 
 
 
@@ -66,7 +71,7 @@ public class EjercicioEnClaseJuego {
      * @param sc La entrada de teclado en la que el jugador nos pone las coordenadas.
      */
     public static void jugarTurno(char jugador, char[][] tablero, Scanner sc) {
-        System.out.println("Empieza el jugador " + jugador);
+        System.out.println("Le toca al jugador " + jugador);
 
         //Mostrar el tablero
         mostrarTablero(tablero);
@@ -78,5 +83,9 @@ public class EjercicioEnClaseJuego {
         tablero[coordenadas[0]][coordenadas[1]] = jugador;
     }
 
+    public static boolean hanGanado(char [][]tablero, int[] coordenadasUltima){
+        
+
+    }
 
 }
