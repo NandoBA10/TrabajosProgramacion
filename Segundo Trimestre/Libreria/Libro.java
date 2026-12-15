@@ -1,4 +1,4 @@
-package Modelo;
+package Libreria;
 public class Libro {
     private String titulo;
     int paginas;

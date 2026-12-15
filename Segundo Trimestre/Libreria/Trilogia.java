@@ -1,4 +1,4 @@
-package Modelo;
+package Libreria;
 public class Trilogia {
     String nombre;
 }
