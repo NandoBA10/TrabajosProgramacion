@@ -6,11 +6,11 @@ public class Patrulla {
     private Soldado[] Soldados;
 
     public Patrulla(Soldado[]soldados){
-        this.soldados = Arrays.copyOf(soldados, soldados.length);
+        this.Soldados = Arrays.copyOf(soldados, soldados.length);
     }
 
     public Soldado getJefe() {
-        return this.soldados[0];
+        return this.Soldados[0];
     }
 }
 

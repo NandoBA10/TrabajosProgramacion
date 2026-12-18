@@ -1,15 +1,12 @@
 package Soldado;
 
 public class Soldado {
-    public static void main(String[] args) {
         private String nombre;
         private int balas;
-        private String tipo;
-        public static int municionEnDeposito;
+        private TiposSoldado tipo;
+        public static int municionEnDeposito = 10;
 
-    }
-
-    public Soldado(String nombre, int balas, String tipo){
+    public Soldado(String nombre, int balas, TiposSoldado tipo){
 
         this.nombre = nombre;
         this.balas = balas;
@@ -17,7 +14,7 @@ public class Soldado {
 
     }
 
-    public Soldado(String nombre, String tipo){
+    public Soldado(String nombre, TiposSoldado tipo){
         this(nombre);
         this.nombre = nombre;
         this.balas = 10;
@@ -31,7 +28,7 @@ public class Soldado {
         }
         this.nombre = nombre;
         this.balas = 10;
-        this.tipo = "Infanteria";
+        this.tipo = TiposSoldado.INFANTERIA;
     };
 
     public void disparar(int balas){
@@ -54,5 +51,15 @@ public class Soldado {
     }
 
     
+    public String toString() {
+        return "Soldado [nombre=" + nombre + ", balas=" + balas + ", tipo=" + tipo + "]";
+    }
+
+    public TiposSoldado getTipo() {
+        return tipo;
+    }
+
+    
+
 }
 
